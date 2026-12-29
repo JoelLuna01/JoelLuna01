@@ -1,5 +1,3 @@
-
-
 <h1 align="center">Joel Luna Rojas</h1>
 
 <h3 align="center">Data Analyst & UX/UI Designer</h3>
@@ -19,7 +17,9 @@ Transformo datos en decisiones y diseño en experiencias digitales claras y func
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
 </p>
 
-<p align="center"> [![My Skills (https://skillicons.dev/icons?i=figma,python,mysql,js,html,css,git,github)](https://skillicons.dev)</p>
+<p align="center">
+<img src="https://skillicons.dev/icons?i=figma,python,mysql,js,html,css,git,github" />
+</p>
 
 ---
 
